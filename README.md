@@ -15,6 +15,10 @@ GitHub deposunu hafif tutmak amacıyla veri seti bu repoya dahil edilmemiştir. 
 3. Bu projenin ana dizininde `data/` adında bir klasör oluşturun.
 4. Çıkardığınız tüm sınıf klasörlerini (örn. `Agriculture`, `Desert`, `Forest`, vb.) doğrudan oluşturduğunuz `data/` klasörünün içine kopyalayın.
 
+<img width="900" height="350" alt="training_history" src="https://github.com/user-attachments/assets/6d3212be-3eb1-40c1-8d88-07a9337d150a" />
+
+<img width="800" height="800" alt="random_9_predictions" src="https://github.com/user-attachments/assets/e4cd0580-4b30-4cf4-a552-fe416a96de8d" />
+
 ## Proje Yapısı
 ```text
 ├── data/                   
@@ -25,10 +29,8 @@ GitHub deposunu hafif tutmak amacıyla veri seti bu repoya dahil edilmemiştir. 
 ├── utils.py                
 ├── main.py                
 ├── .gitignore              
-└── README.md             
+└── README.md          
 
 
-<img width="900" height="350" alt="training_history" src="https://github.com/user-attachments/assets/6d3212be-3eb1-40c1-8d88-07a9337d150a" />
 
-<img width="800" height="800" alt="random_9_predictions" src="https://github.com/user-attachments/assets/e4cd0580-4b30-4cf4-a552-fe416a96de8d" />
 
