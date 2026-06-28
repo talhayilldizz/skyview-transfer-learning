@@ -6,3 +6,5 @@ data/
 # Python önbellek dosyaları (Gereksiz kalabalık yaratmaması için)
 __pycache__/
 *.pyc
+
+.vscode/
