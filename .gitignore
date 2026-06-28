@@ -1,0 +1,8 @@
+# Veri setleri ve test görselleri
+data/
+*.jpg
+*.png
+
+# Python önbellek dosyaları (Gereksiz kalabalık yaratmaması için)
+__pycache__/
+*.pyc
