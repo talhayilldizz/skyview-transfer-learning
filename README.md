@@ -26,3 +26,9 @@ GitHub deposunu hafif tutmak amacıyla veri seti bu repoya dahil edilmemiştir. 
 ├── main.py                
 ├── .gitignore              
 └── README.md             
+
+
+<img width="900" height="350" alt="training_history" src="https://github.com/user-attachments/assets/6d3212be-3eb1-40c1-8d88-07a9337d150a" />
+
+<img width="800" height="800" alt="random_9_predictions" src="https://github.com/user-attachments/assets/e4cd0580-4b30-4cf4-a552-fe416a96de8d" />
+
